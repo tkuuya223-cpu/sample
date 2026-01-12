@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang ="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div id="loader">
+    <div class="loader-line"></div>
+  </div>
+<header>
+  <div class="header-inner">
+
+    <a href="#" class="logo">
+      <img src="img/ロゴ.png" class="logo-img" onerror="this.src='https://placehold.jp/24/800000/ffffff/100x100.png?text=LM1'">
+      <div class="logo-text">百味</div>
+    </a>
+
+    <!-- ハンバーガーボタン -->
+    <button class="hamburger" id="hamburger" aria-label="メニュー">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="nav">
+      <button class="nav-close" id="navClose" aria-label="閉じる">×</button>
+
+      <a href="#menu">Menu</a>
+      <a href="#instagram">Instagram</a>
+      <a href="#about">About</a>
+      <a href="#recruit">Recruit</a>
+    </nav>
+
+  </div>
+</header>
+
+  <main>
+    <section class="hero">
+      <img src="img/kv.jpg" alt="Mala Soup" class="hero-img" onerror="this.src='https://images.unsplash.com/photo-1623479322729-28b25c16b011?auto=format&fit=crop&w=1600&q=80'">
+      <div class="hero-content">
+        <h1 class="hero-title fade-up">新潟で味わえる<br>本格的麻辣湯</h1>
+      </div>
+    </section>
+
+    <section id="menu" class="reveal">
+      <h2>本格的麻辣湯</h2>
+      <div class="menu-container">
+        <div class="menu-item">
+          <img src="img/menu.jpg" class="menu-thumb" alt="麻辣湯" onerror="this.src='https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?auto=format&fit=crop&w=600&q=80'">
+          <div class="menu-info">
+            <div class="menu-name">中辛 麻辣湯</div>
+          </div>
+        </div>
+      </div>
+      <div class="spicy-box">
+        <h3>選べる辛さ</h3>
+        <div class="spicy-levels">
+          <div class="level">0.白湯</div>
+          <div class="level">1.ピリ辛</div>
+          <div class="level active">2.中辛</div>
+          <div class="level">3.大辛</div>
+          <div class="level">4.激辛</div>
+          <div class="level">5.極辛</div>
+          <div class="level">6.極極辛</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="instagram" class="bg-light reveal">
+      <h2><span>INSTAGRAM</span>公式インスタグラム</h2>
+      <div class="insta-grid">
+        <div class="insta-item"><img src="img/insta.1.png" alt="Insta 1"></div>
+        <div class="insta-item"><img src="img/insta.2.png" alt="Insta 2"></div>
+        <div class="insta-item"><img src="img/insta.3.jpg" alt="Insta 3"></div>
+        <div class="insta-item"><img src="img/insta.4.jpg" alt="Insta 4"></div>
+        <div class="insta-item"><img src="img/insta.5.jpg" alt="Insta 5"></div>
+        <div class="insta-item"><img src="img/insta.6.jpg" alt="Insta 6"></div>
+      </div>
+      <p class="insta-link">
+            <a href="https://www.instagram.com/hyakumi_niigata/" target="_blank">@hyakumi_niigata をフォロー</a>
+        </p>
+    </section>
+
+    <section id="about" class="reveal">
+      <h2><span>ABOUT</span>会社概要・アクセス</h2>
+      <div class="flex-box">
+        <table class="info-table">
+          <tr>
+            <th>会社名</th>
+            <td>LM-1株式会社</td>
+          </tr>
+          <tr>
+            <th>代表</th>
+            <td>呂 咸霖 (RO KANRIN)</td>
+          </tr>
+          <tr>
+            <th>所在地</th>
+            <td>〒950-2111 <br>新潟県新潟市西区大学南２丁目１−４７</td>
+          </tr>
+          <tr>
+            <th>連絡先</th>
+            <td>Im1lvxianlin@gmail.com</td>
+          </tr>
+        </table>
+        <div class="map-wrap">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3148.8152345678!2d138.938883!3d37.868884!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5ff4c997193f5451%3A0x6782f9d77e408d6c!2z44CSOTUwLTIxMTEg5paw5r2f55yM5paw5r2f5biC6KW_5Yy65aSn5a2m5Y2X77yS5LiB55uu77yR4oiS77yU77yX!5e0!3m2!1sja!2sjp!4v1715600000000!5m2!1sja!2sjp" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <section id="recruit" class="reveal">
+      <div class="recruit-box">
+        <h2>RECRUIT<span>採用情報</span></h2>
+        <p>スパイスと共に、新しい自分を見つけよう。</p>
+        <p>※応募はInstagramのDMまで</p>
+        <a href="https://www.instagram.com/hyakumi_niigata?igsh=MTlvaHdieHdvOWp1ZA==" class="btn-recruit">エントリーする</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 LM-1 Co., Ltd.</p>
+  </footer>
+
+  <script>
+    window.onload = () => {
+      setTimeout(() => { document.getElementById('loader').classList.add('is-loaded'); }, 600);
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('is-active'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+  <script>
+    const hamburger = document.getElementById('hamburger');
+    const nav = document.getElementById('nav');
+    const navLinks = nav.querySelectorAll('a');
+    const navClose = document.getElementById('navClose');
+
+    // ハンバーガーを押す
+    hamburger.addEventListener('click', () => {
+      nav.classList.add('active');
+      hamburger.classList.add('is-open');
+    });
+
+    // ×ボタン
+    navClose.addEventListener('click', () => {
+      nav.classList.remove('active');
+      hamburger.classList.remove('is-open');
+    });
+
+    // ナビリンクを押す
+    navLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        nav.classList.remove('active');
+        hamburger.classList.remove('is-open');
+      });
+    });
+  </script>
+</body>
+</html>
